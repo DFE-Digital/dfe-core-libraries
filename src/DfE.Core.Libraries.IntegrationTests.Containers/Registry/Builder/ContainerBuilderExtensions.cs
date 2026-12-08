@@ -10,6 +10,7 @@ namespace DfE.Core.Libraries.IntegrationTests.Containers.Registry.Builder;
 public static class ContainerBuilderExtensions
 {
     // Note: public as shared with Postgres project could be split 
+    [Obsolete]
     public static TBuilder WithContainerOptions<TBuilder, TContainer, TConfiguration>(this TBuilder builder, ContainerOptions options)
             where TContainer : IContainer
             where TConfiguration : IContainerConfiguration
@@ -140,6 +141,7 @@ public static class ContainerBuilderExtensions
         return builder.WithCommand(flattenedArgs);
     }
 
+    [Obsolete]
     private static TBuilder WithMountedResources<
         TBuilder,
         TContainer,

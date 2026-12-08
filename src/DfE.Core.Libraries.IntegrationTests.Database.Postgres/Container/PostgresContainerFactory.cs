@@ -20,6 +20,7 @@ internal sealed class PostgresContainerFactory : IContainerFactory
         _networkRegistry = networkRegistry;
     }
 
+    [Obsolete]
     public async Task<IContainer> CreateAsync(string key, CancellationToken cancellationToken)
     {
         PostgresContainerOptions containerOptions = _options.Get(key);
