@@ -1,6 +1,6 @@
-﻿using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Evaluators;
-using System.Linq.Expressions;
+﻿using System.Linq.Expressions;
 using System.Reflection;
+using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Evaluators;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Resolvers.Evaluators;
 
@@ -128,7 +128,7 @@ public sealed class ExpressionEvaluatorTests
 
         InvalidOperationException inner =
             Assert.IsType<InvalidOperationException>(exception.InnerException);
-        
+
         Assert.Equal("boom", inner.Message);
     }
 

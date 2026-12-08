@@ -1,5 +1,5 @@
-﻿using DfE.Core.Libraries.QueryEngine.Model.Nodes;
-using System.Linq.Expressions;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Model.Nodes;
 
 namespace DfE.Core.Libraries.QueryEngine.SyntaxEmitters.SqlNodeEmitters;
 
@@ -14,6 +14,6 @@ public abstract class SqlNodeEmitter<TNode> : ISqlNodeEmitter where TNode : SqlN
 
         return EmitTyped((TNode)node, context);
     }
-        
+
     protected abstract Expression EmitTyped(TNode node, SqlNodeEmitterContext context);
 }

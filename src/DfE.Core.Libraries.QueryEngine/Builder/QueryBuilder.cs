@@ -1,10 +1,10 @@
-﻿using DfE.Core.Libraries.DesignPatterns.Specification;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.DesignPatterns.Specification;
 using DfE.Core.Libraries.QueryEngine.Metadata;
 using DfE.Core.Libraries.QueryEngine.Model.Nodes;
 using DfE.Core.Libraries.QueryEngine.Predicate;
 using DfE.Core.Libraries.QueryEngine.Predicate.MethodCallStrategies;
 using DfE.Core.Libraries.QueryEngine.Projection;
-using System.Linq.Expressions;
 
 namespace DfE.Core.Libraries.QueryEngine.Builder;
 

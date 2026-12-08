@@ -1,7 +1,7 @@
-﻿using DfE.Core.Libraries.QueryEngine.Predicate.Orchestration.Search.Options;
+﻿using System.Diagnostics.CodeAnalysis;
+using DfE.Core.Libraries.QueryEngine.Predicate.Orchestration.Search.Options;
 using Microsoft.Extensions.Options;
 using Moq;
-using System.Diagnostics.CodeAnalysis;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Orchestration.TestDoubles;
 

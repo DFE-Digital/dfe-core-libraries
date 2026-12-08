@@ -1,4 +1,5 @@
-﻿using DfE.Core.Libraries.DesignPatterns.Specification;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.DesignPatterns.Specification;
 using DfE.Core.Libraries.QueryEngine.Builder;
 using DfE.Core.Libraries.QueryEngine.Metadata;
 using DfE.Core.Libraries.QueryEngine.Predicate;
@@ -10,7 +11,6 @@ using DfE.Core.Libraries.QueryEngine.UnitTests.Builder.TestDoubles;
 using DfE.Core.Libraries.QueryEngine.UnitTests.Builder.TestDoubles.Builders;
 using DfE.Core.Libraries.QueryEngine.UnitTests.Builder.TestDoubles.Stubs;
 using Moq;
-using System.Linq.Expressions;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Builder;
 

@@ -1,7 +1,7 @@
-﻿using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Extractors;
-using Moq;
-using System.Diagnostics.CodeAnalysis;
+﻿using System.Diagnostics.CodeAnalysis;
 using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Extractors;
+using Moq;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Projection.Resolvers.TestDoubles;
 
@@ -16,12 +16,12 @@ internal static class PropertyChainExtractorTestDouble
         PropertyChainResult result)
     {
         Mock<IPropertyChainExtractor> mock = Mock();
-        
+
         mock
             .Setup(e => e.Extract(node))
             .Returns(result)
             .Verifiable();
-        
+
         return mock;
     }
 }

@@ -1,8 +1,8 @@
-﻿using DfE.Core.Libraries.QueryEngine.Model.Nodes;
+﻿using System.Diagnostics.CodeAnalysis;
+using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Model.Nodes;
 using DfE.Core.Libraries.QueryEngine.Predicate;
 using DfE.Core.Libraries.QueryEngine.Predicate.MethodCallStrategies;
-using System.Diagnostics.CodeAnalysis;
-using System.Linq.Expressions;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.MethodCallStrategies.TestDoubles;
 
@@ -23,7 +23,8 @@ internal sealed class StubMethodCallStrategy : IMethodCallStrategy
             PredicateBuildContext,
             Func<Expression, SqlNode?>,
             Func<Expression, object?>>? executeHandler = null)
-        : this(_ => canHandle, executeHandler){
+        : this(_ => canHandle, executeHandler)
+    {
     }
 
     public StubMethodCallStrategy(
@@ -32,7 +33,8 @@ internal sealed class StubMethodCallStrategy : IMethodCallStrategy
             MethodCallExpression,
             PredicateBuildContext,
             Func<Expression, SqlNode?>,
-            Func<Expression, object?>>? executeHandler = null){
+            Func<Expression, object?>>? executeHandler = null)
+    {
         ArgumentNullException.ThrowIfNull(canHandlePredicate);
         _canHandlePredicate = canHandlePredicate;
         _executeHandler = executeHandler;

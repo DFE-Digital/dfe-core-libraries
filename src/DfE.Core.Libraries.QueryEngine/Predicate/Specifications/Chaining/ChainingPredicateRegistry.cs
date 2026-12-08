@@ -1,5 +1,5 @@
-﻿using DfE.Core.Libraries.DesignPatterns.Specification;
-using System.Linq.Expressions;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.DesignPatterns.Specification;
 
 namespace DfE.Core.Libraries.QueryEngine.Predicate.Specifications.Chaining;
 

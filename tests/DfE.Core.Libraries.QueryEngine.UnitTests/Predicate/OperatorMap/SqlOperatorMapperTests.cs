@@ -1,5 +1,5 @@
-﻿using DfE.Core.Libraries.QueryEngine.Predicate.OperatorMap;
-using System.Linq.Expressions;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Predicate.OperatorMap;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.OperatorMap;
 

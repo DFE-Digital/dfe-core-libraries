@@ -1,6 +1,6 @@
-﻿using DfE.Core.Libraries.QueryEngine.Projection;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Projection;
 using DfE.Core.Libraries.QueryEngine.UnitTests.Projection.TestDoubles;
-using System.Linq.Expressions;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Projection;
 

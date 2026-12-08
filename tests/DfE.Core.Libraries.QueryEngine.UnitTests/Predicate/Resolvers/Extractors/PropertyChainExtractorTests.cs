@@ -1,5 +1,5 @@
-﻿using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Extractors;
-using System.Linq.Expressions;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Extractors;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Resolvers.Extractors;
 

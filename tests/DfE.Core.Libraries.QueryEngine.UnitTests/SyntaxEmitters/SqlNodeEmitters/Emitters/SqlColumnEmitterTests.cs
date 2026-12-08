@@ -1,8 +1,8 @@
-﻿using DfE.Core.Libraries.QueryEngine.Model.Nodes;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Model.Nodes;
 using DfE.Core.Libraries.QueryEngine.SyntaxEmitters.SqlNodeEmitters;
 using DfE.Core.Libraries.QueryEngine.SyntaxEmitters.SqlNodeEmitters.Emitters;
 using DfE.Core.Libraries.QueryEngine.UnitTests.SyntaxEmitters.SqlNodeEmitters.Emitters.TestDoubles;
-using System.Linq.Expressions;
 using GiasEstablishment =
     DfE.Core.Libraries.QueryEngine.UnitTests.SyntaxEmitters.SqlNodeEmitters.Emitters.TestDoubles.SqlNodeEmitterTestDouble.GiasEstablishment;
 

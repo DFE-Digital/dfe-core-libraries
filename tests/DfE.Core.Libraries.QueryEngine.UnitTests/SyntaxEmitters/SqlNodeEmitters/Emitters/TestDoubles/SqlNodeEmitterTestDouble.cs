@@ -1,9 +1,9 @@
-﻿using DfE.Core.Libraries.QueryEngine.Model.Nodes;
-using DfE.Core.Libraries.QueryEngine.SyntaxEmitters.SqlNodeEmitters;
-using System.Diagnostics.CodeAnalysis;
+﻿using System.Diagnostics.CodeAnalysis;
 using System.Linq.Expressions;
 using System.Reflection;
 using System.Runtime.CompilerServices;
+using DfE.Core.Libraries.QueryEngine.Model.Nodes;
+using DfE.Core.Libraries.QueryEngine.SyntaxEmitters.SqlNodeEmitters;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.SyntaxEmitters.SqlNodeEmitters.Emitters.TestDoubles;
 

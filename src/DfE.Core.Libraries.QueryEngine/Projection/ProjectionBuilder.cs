@@ -1,9 +1,9 @@
-﻿using DfE.Core.Libraries.QueryEngine.Builder;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Builder;
 using DfE.Core.Libraries.QueryEngine.Metadata;
 using DfE.Core.Libraries.QueryEngine.Model.Nodes;
 using DfE.Core.Libraries.QueryEngine.Projection.Model;
 using DfE.Core.Libraries.QueryEngine.Projection.Resolvers;
-using System.Linq.Expressions;
 
 namespace DfE.Core.Libraries.QueryEngine.Projection;
 
@@ -66,7 +66,7 @@ public sealed class ProjectionBuilder : ExpressionVisitor
 
             TableColumn resolved =
                 _columnResolver.Resolve(memberExpr, _allocator);
-            
+
             AddColumn(resolved, assign.Member.Name);
         }
 

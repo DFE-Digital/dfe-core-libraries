@@ -1,9 +1,9 @@
-﻿using DfE.Core.Libraries.QueryEngine.Predicate;
+﻿using System.Diagnostics.CodeAnalysis;
+using DfE.Core.Libraries.QueryEngine.Predicate;
 using DfE.Core.Libraries.QueryEngine.Predicate.MethodCallStrategies;
 using DfE.Core.Libraries.QueryEngine.Predicate.OperatorMap;
 using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers;
 using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Evaluators;
-using System.Diagnostics.CodeAnalysis;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Builder.TestDoubles.Builders;
 

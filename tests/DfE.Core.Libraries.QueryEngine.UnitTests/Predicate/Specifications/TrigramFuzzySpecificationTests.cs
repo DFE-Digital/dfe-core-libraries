@@ -1,6 +1,6 @@
-﻿using DfE.Core.Libraries.QueryEngine.Predicate.Specifications;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Predicate.Specifications;
 using Microsoft.EntityFrameworkCore;
-using System.Linq.Expressions;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Specifications;
 

@@ -1,7 +1,7 @@
-﻿using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Extractors;
-using Moq;
-using System.Diagnostics.CodeAnalysis;
+﻿using System.Diagnostics.CodeAnalysis;
 using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Extractors;
+using Moq;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Resolvers.TestDoubles;
 

@@ -1,6 +1,6 @@
-﻿using DfE.Core.Libraries.QueryEngine.Metadata;
+﻿using System.Diagnostics.CodeAnalysis;
+using DfE.Core.Libraries.QueryEngine.Metadata;
 using Moq;
-using System.Diagnostics.CodeAnalysis;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Projection.Resolvers.TestDoubles;
 
@@ -15,7 +15,7 @@ internal static class EntityMetadataProviderTestDouble
         EntityMetadata metadata)
     {
         Mock<IEntityMetadataProvider> mock = Mock();
-        
+
         mock
             .Setup(m => m.Get(entityType))
             .Returns(metadata)

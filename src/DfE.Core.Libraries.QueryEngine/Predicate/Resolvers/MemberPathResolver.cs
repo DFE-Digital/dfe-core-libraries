@@ -1,7 +1,7 @@
-﻿using DfE.Core.Libraries.QueryEngine.Model.Nodes;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Model.Nodes;
 using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Evaluators;
 using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Extractors;
-using System.Linq.Expressions;
 
 namespace DfE.Core.Libraries.QueryEngine.Predicate.Resolvers;
 

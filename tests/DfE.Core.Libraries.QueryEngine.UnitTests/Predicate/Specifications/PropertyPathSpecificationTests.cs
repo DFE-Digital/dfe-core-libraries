@@ -1,5 +1,5 @@
-﻿using DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Specifications.TestDoubles;
-using System.Linq.Expressions;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Specifications.TestDoubles;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Specifications;
 

@@ -1,7 +1,7 @@
-﻿using DfE.Core.Libraries.DesignPatterns.Specification;
-using DfE.Core.Libraries.QueryEngine.Predicate.Specifications.Factories.Contributors;
-using System.Diagnostics.CodeAnalysis;
+﻿using System.Diagnostics.CodeAnalysis;
 using System.Linq.Expressions;
+using DfE.Core.Libraries.DesignPatterns.Specification;
+using DfE.Core.Libraries.QueryEngine.Predicate.Specifications.Factories.Contributors;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.TestDoubles;
 

@@ -1,9 +1,9 @@
-﻿using DfE.Core.Libraries.QueryEngine.Model.Nodes;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Model.Nodes;
 using DfE.Core.Libraries.QueryEngine.SyntaxEmitters.SqlNodeEmitters;
 using DfE.Core.Libraries.QueryEngine.SyntaxEmitters.SqlNodeEmitters.Emitters;
 using DfE.Core.Libraries.QueryEngine.UnitTests.SyntaxEmitters.SqlNodeEmitters.Emitters.TestDoubles;
 using Microsoft.EntityFrameworkCore;
-using System.Linq.Expressions;
 using GiasNodeStub =
     DfE.Core.Libraries.QueryEngine.UnitTests.SyntaxEmitters.SqlNodeEmitters.Emitters.TestDoubles.SqlNodeEmitterTestDouble.GiasNodeStub;
 

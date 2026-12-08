@@ -1,9 +1,9 @@
-﻿using DfE.Core.Libraries.QueryEngine.Builder;
+﻿using System.Diagnostics.CodeAnalysis;
+using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Builder;
 using DfE.Core.Libraries.QueryEngine.Projection.Model;
 using DfE.Core.Libraries.QueryEngine.Projection.Resolvers;
 using Moq;
-using System.Diagnostics.CodeAnalysis;
-using System.Linq.Expressions;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Projection.TestDoubles;
 

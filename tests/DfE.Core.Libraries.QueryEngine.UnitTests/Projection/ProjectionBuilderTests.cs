@@ -1,4 +1,6 @@
-﻿using DfE.Core.Libraries.QueryEngine.Builder;
+﻿using System.Linq.Expressions;
+using System.Reflection;
+using DfE.Core.Libraries.QueryEngine.Builder;
 using DfE.Core.Libraries.QueryEngine.Metadata;
 using DfE.Core.Libraries.QueryEngine.Model.Nodes;
 using DfE.Core.Libraries.QueryEngine.Projection;
@@ -6,8 +8,6 @@ using DfE.Core.Libraries.QueryEngine.Projection.Model;
 using DfE.Core.Libraries.QueryEngine.Projection.Resolvers;
 using DfE.Core.Libraries.QueryEngine.UnitTests.Projection.TestDoubles;
 using Moq;
-using System.Linq.Expressions;
-using System.Reflection;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Projection;
 

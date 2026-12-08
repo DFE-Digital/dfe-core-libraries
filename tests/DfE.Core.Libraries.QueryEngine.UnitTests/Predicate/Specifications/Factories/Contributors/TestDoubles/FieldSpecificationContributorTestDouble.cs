@@ -1,7 +1,7 @@
-﻿using DfE.Core.Libraries.DesignPatterns.Specification;
+﻿using System.Diagnostics.CodeAnalysis;
+using DfE.Core.Libraries.DesignPatterns.Specification;
 using DfE.Core.Libraries.QueryEngine.Predicate.Specifications.Factories.Contributors;
 using Moq;
-using System.Diagnostics.CodeAnalysis;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Specifications.Factories.Contributors.TestDoubles;
 

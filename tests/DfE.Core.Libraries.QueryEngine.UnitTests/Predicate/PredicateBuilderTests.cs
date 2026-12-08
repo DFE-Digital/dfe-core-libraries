@@ -1,4 +1,5 @@
-﻿using DfE.Core.Libraries.QueryEngine.Builder;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Builder;
 using DfE.Core.Libraries.QueryEngine.Metadata;
 using DfE.Core.Libraries.QueryEngine.Model.Nodes;
 using DfE.Core.Libraries.QueryEngine.Predicate;
@@ -8,7 +9,6 @@ using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers;
 using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Evaluators;
 using DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.TestDouble;
 using Moq;
-using System.Linq.Expressions;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate;
 
@@ -46,7 +46,7 @@ public sealed class PredicateBuilderTests
             MemberPathResolverTestDouble.Mock();
         Mock<IExpressionEvaluator> evaluatorMock =
             ExpressionEvaluatorTestDouble.Mock();
-        Mock<ISqlOperatorMapper> operatorMapperMock = 
+        Mock<ISqlOperatorMapper> operatorMapperMock =
             SqlOperatorMapperTestDouble.Mock();
 
         // act/assert

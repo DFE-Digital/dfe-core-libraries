@@ -1,7 +1,7 @@
-﻿using DfE.Core.Libraries.DesignPatterns.Specification;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.DesignPatterns.Specification;
 using DfE.Core.Libraries.QueryEngine.Builder;
 using DfE.Core.Libraries.QueryEngine.Model.Nodes;
-using System.Linq.Expressions;
 
 namespace DfE.Core.Libraries.QueryEngine.QueryEngines.SqlText;
 

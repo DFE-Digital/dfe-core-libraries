@@ -1,6 +1,6 @@
-﻿using DfE.Core.Libraries.QueryEngine.Metadata;
+﻿using System.Diagnostics.CodeAnalysis;
+using DfE.Core.Libraries.QueryEngine.Metadata;
 using DfE.Core.Libraries.QueryEngine.UnitTests.Builder.TestDoubles.Stubs;
-using System.Diagnostics.CodeAnalysis;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Builder.TestDoubles.Builders;
 

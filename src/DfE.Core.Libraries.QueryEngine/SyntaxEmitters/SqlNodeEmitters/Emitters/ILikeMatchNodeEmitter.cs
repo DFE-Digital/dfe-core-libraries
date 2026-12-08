@@ -1,7 +1,7 @@
-﻿using DfE.Core.Libraries.QueryEngine.Model.Nodes;
-using Microsoft.EntityFrameworkCore;
-using System.Linq.Expressions;
+﻿using System.Linq.Expressions;
 using System.Reflection;
+using DfE.Core.Libraries.QueryEngine.Model.Nodes;
+using Microsoft.EntityFrameworkCore;
 
 namespace DfE.Core.Libraries.QueryEngine.SyntaxEmitters.SqlNodeEmitters.Emitters;
 

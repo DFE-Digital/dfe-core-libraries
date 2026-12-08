@@ -1,5 +1,5 @@
-﻿using DfE.Core.Libraries.QueryEngine.Predicate.Specifications.PropertyPathResolution;
-using System.Linq.Expressions;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Predicate.Specifications.PropertyPathResolution;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Specifications.PropertyPathResolution;
 

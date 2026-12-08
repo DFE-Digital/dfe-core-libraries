@@ -1,12 +1,12 @@
-﻿using DfE.Core.Libraries.QueryEngine.Model.Nodes;
+﻿using System.Linq.Expressions;
+using System.Reflection;
+using DfE.Core.Libraries.QueryEngine.Model.Nodes;
 using DfE.Core.Libraries.QueryEngine.Predicate;
 using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers;
 using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Evaluators;
 using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Extractors;
 using DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Resolvers.TestDoubles;
 using Moq;
-using System.Linq.Expressions;
-using System.Reflection;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Resolvers;
 

@@ -1,9 +1,9 @@
-﻿using DfE.Core.Libraries.QueryEngine.Predicate;
-using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers;
-using Moq;
-using System.Diagnostics.CodeAnalysis;
+﻿using System.Diagnostics.CodeAnalysis;
 using System.Linq.Expressions;
 using System.Reflection;
+using DfE.Core.Libraries.QueryEngine.Predicate;
+using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers;
+using Moq;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Resolvers.TestDoubles;
 

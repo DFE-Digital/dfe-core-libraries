@@ -29,12 +29,12 @@ public static class ConfiguredProjectionExpressionBuilder
                 columnSet.Count > 0 && !columnSet.Contains(dtoProp.Name);
 
             if (!dtoProp.CanWrite ||
-                isExcludedBySelection){ continue; }
+                isExcludedBySelection) { continue; }
 
             PropertyInfo? entityProp =
                 entityType.GetProperty(dtoProp.Name, EntityPropertyFlags);
-            
-            if (entityProp?.CanRead != true){ continue; }
+
+            if (entityProp?.CanRead != true) { continue; }
 
             bindings.Add(CreateMemberBinding(parameter, entityProp, dtoProp));
         }

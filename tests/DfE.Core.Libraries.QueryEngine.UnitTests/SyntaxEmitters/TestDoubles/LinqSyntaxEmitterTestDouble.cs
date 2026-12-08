@@ -1,10 +1,10 @@
-﻿using DfE.Core.Libraries.QueryEngine.Model.Nodes;
-using DfE.Core.Libraries.QueryEngine.SyntaxEmitters.SqlNodeEmitters;
-using Moq;
-using System.Diagnostics.CodeAnalysis;
+﻿using System.Diagnostics.CodeAnalysis;
 using System.Linq.Expressions;
 using System.Reflection;
 using System.Runtime.CompilerServices;
+using DfE.Core.Libraries.QueryEngine.Model.Nodes;
+using DfE.Core.Libraries.QueryEngine.SyntaxEmitters.SqlNodeEmitters;
+using Moq;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.SyntaxEmitters.TestDoubles;
 

@@ -1,11 +1,11 @@
-﻿using DfE.Core.Libraries.QueryEngine.Builder;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Builder;
 using DfE.Core.Libraries.QueryEngine.Metadata;
 using DfE.Core.Libraries.QueryEngine.Model.Nodes;
 using DfE.Core.Libraries.QueryEngine.Predicate.MethodCallStrategies;
 using DfE.Core.Libraries.QueryEngine.Predicate.OperatorMap;
 using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers;
 using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Evaluators;
-using System.Linq.Expressions;
 
 namespace DfE.Core.Libraries.QueryEngine.Predicate;
 

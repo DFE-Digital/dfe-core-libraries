@@ -1,9 +1,9 @@
-﻿using DfE.Core.Libraries.QueryEngine.Builder;
+﻿using System.Diagnostics.CodeAnalysis;
+using DfE.Core.Libraries.QueryEngine.Builder;
 using DfE.Core.Libraries.QueryEngine.Metadata;
 using DfE.Core.Libraries.QueryEngine.Predicate.Resolvers.Extractors;
 using DfE.Core.Libraries.QueryEngine.Projection;
 using DfE.Core.Libraries.QueryEngine.Projection.Resolvers;
-using System.Diagnostics.CodeAnalysis;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Builder.TestDoubles.Builders;
 

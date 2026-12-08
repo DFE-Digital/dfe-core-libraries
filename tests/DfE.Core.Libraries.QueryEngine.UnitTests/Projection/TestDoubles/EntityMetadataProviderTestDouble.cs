@@ -1,6 +1,6 @@
-﻿using DfE.Core.Libraries.QueryEngine.Metadata;
+﻿using System.Diagnostics.CodeAnalysis;
+using DfE.Core.Libraries.QueryEngine.Metadata;
 using Moq;
-using System.Diagnostics.CodeAnalysis;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Projection.TestDoubles;
 

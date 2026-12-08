@@ -1,5 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
-using System.Diagnostics.CodeAnalysis;
+﻿using System.Diagnostics.CodeAnalysis;
+using Microsoft.EntityFrameworkCore;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.QueryEngines.EntityFramework.TestDoubles;
 
@@ -16,7 +16,8 @@ internal static class EntityFrameworkQuerySourceProviderTestDouble
     public sealed class GiasQuerySourceDbContext : DbContext
     {
         public GiasQuerySourceDbContext(DbContextOptions<GiasQuerySourceDbContext> options)
-            : base(options){
+            : base(options)
+        {
         }
 
         public DbSet<Establishment> Establishments => Set<Establishment>();

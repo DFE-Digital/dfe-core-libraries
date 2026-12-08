@@ -1,18 +1,19 @@
-﻿using DfE.Core.Libraries.DesignPatterns.Specification;
+﻿using System.Collections;
+using System.Diagnostics.CodeAnalysis;
+using System.Linq.Expressions;
+using DfE.Core.Libraries.DesignPatterns.Specification;
 using DfE.Core.Libraries.QueryEngine.Model.Nodes;
 using DfE.Core.Libraries.QueryEngine.SyntaxEmitters;
 using Microsoft.EntityFrameworkCore;
 using Moq;
-using System.Collections;
-using System.Diagnostics.CodeAnalysis;
-using System.Linq.Expressions;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.QueryEngines.EntityFramework.TestDoubles;
 
 [ExcludeFromCodeCoverage]
 internal static class EntityFrameworkQueryEngineTestDouble
 {
-    public sealed class EmptyDbContext : DbContext{
+    public sealed class EmptyDbContext : DbContext
+    {
     }
 
     public sealed class Establishment

@@ -1,5 +1,5 @@
-﻿using DfE.Core.Libraries.QueryEngine.Metadata.Resolvers;
-using System.Diagnostics.CodeAnalysis;
+﻿using System.Diagnostics.CodeAnalysis;
+using DfE.Core.Libraries.QueryEngine.Metadata.Resolvers;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Metadata.TestDoubles;
 

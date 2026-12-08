@@ -1,6 +1,6 @@
-﻿using DfE.Core.Libraries.QueryEngine.Predicate.Specifications;
-using System.Diagnostics.CodeAnalysis;
+﻿using System.Diagnostics.CodeAnalysis;
 using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Predicate.Specifications;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Specifications.TestDoubles;
 

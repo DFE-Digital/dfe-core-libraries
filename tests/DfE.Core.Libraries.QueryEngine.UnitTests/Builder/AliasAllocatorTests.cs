@@ -1,6 +1,6 @@
-﻿using DfE.Core.Libraries.QueryEngine.Builder;
-using System.Collections.ObjectModel;
+﻿using System.Collections.ObjectModel;
 using System.Globalization;
+using DfE.Core.Libraries.QueryEngine.Builder;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Builder;
 

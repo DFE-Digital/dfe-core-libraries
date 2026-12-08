@@ -1,11 +1,11 @@
-﻿using DfE.Core.Libraries.DesignPatterns.Specification;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.DesignPatterns.Specification;
 using DfE.Core.Libraries.QueryEngine.Builder;
 using DfE.Core.Libraries.QueryEngine.Model.Nodes;
 using DfE.Core.Libraries.QueryEngine.QueryEngines.EntityFramework;
 using DfE.Core.Libraries.QueryEngine.SyntaxEmitters;
 using DfE.Core.Libraries.QueryEngine.UnitTests.QueryEngines.EntityFramework.TestDoubles;
 using Moq;
-using System.Linq.Expressions;
 using Establishment =
     DfE.Core.Libraries.QueryEngine.UnitTests.QueryEngines.EntityFramework.TestDoubles.EntityFrameworkQueryEngineTestDouble.Establishment;
 using EstablishmentSummaryDto =

@@ -1,7 +1,7 @@
-﻿using DfE.Core.Libraries.QueryEngine.Predicate.OperatorMap;
-using Moq;
-using System.Diagnostics.CodeAnalysis;
+﻿using System.Diagnostics.CodeAnalysis;
 using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.Predicate.OperatorMap;
+using Moq;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.TestDouble;
 

@@ -1,11 +1,11 @@
-﻿using DfE.Core.Libraries.DesignPatterns.Specification;
-using DfE.Core.Libraries.QueryEngine.Builder;
-using DfE.Core.Libraries.QueryEngine.Model.Nodes;
-using Moq;
-using System.Diagnostics.CodeAnalysis;
+﻿using System.Diagnostics.CodeAnalysis;
 using System.Linq.Expressions;
 using System.Reflection;
 using System.Runtime.CompilerServices;
+using DfE.Core.Libraries.DesignPatterns.Specification;
+using DfE.Core.Libraries.QueryEngine.Builder;
+using DfE.Core.Libraries.QueryEngine.Model.Nodes;
+using Moq;
 
 namespace DfE.Core.Libraries.QueryEngine.UnitTests.QueryEngines.EntityFramework.TestDoubles;
 
@@ -31,7 +31,7 @@ internal static class SqlQueryBuilderTestDouble
     {
         SqlPredicate predicate =
             (SqlPredicate)RuntimeHelpers.GetUninitializedObject(typeof(SqlPredicate));
-        
+
         SqlNode resolvedNode =
             node ?? CreateConcreteSqlNode();
 
@@ -65,12 +65,12 @@ internal static class SqlQueryBuilderTestDouble
         where TEntity : class
     {
         Mock<ISqlQueryBuilder> mock = Mock();
-        
+
         mock
             .Setup(b => b.Build(spec, projection))
             .Returns(planToReturn)
             .Verifiable();
-        
+
         return mock;
     }
 
@@ -80,12 +80,12 @@ internal static class SqlQueryBuilderTestDouble
         where TEntity : class
     {
         Mock<ISqlQueryBuilder> mock = Mock();
-        
+
         mock
             .Setup(b => b.Build(projection))
             .Returns(planToReturn)
             .Verifiable();
-        
+
         return mock;
     }
 

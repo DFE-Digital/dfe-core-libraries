@@ -1,9 +1,9 @@
-﻿using DfE.Core.Libraries.DesignPatterns.Specification;
+﻿using System.Collections.Frozen;
+using DfE.Core.Libraries.DesignPatterns.Specification;
 using DfE.Core.Libraries.QueryEngine.Predicate.Orchestration.Search.Options;
 using DfE.Core.Libraries.QueryEngine.Predicate.Specifications.Chaining;
 using DfE.Core.Libraries.QueryEngine.Predicate.Specifications.Factories;
 using Microsoft.Extensions.Options;
-using System.Collections.Frozen;
 
 namespace DfE.Core.Libraries.QueryEngine.Predicate.Orchestration.Search;
 

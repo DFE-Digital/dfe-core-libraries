@@ -1,6 +1,6 @@
-﻿using DfE.Core.Libraries.QueryEngine.SyntaxEmitters.SqlNodeEmitters.Emitters;
+﻿using System.Linq.Expressions;
+using DfE.Core.Libraries.QueryEngine.SyntaxEmitters.SqlNodeEmitters.Emitters;
 using DfE.Core.Libraries.QueryEngine.UnitTests.SyntaxEmitters.SqlNodeEmitters.Emitters.TestDoubles;
-using System.Linq.Expressions;
 using GiasEstablishment =
     DfE.Core.Libraries.QueryEngine.UnitTests.SyntaxEmitters.SqlNodeEmitters.Emitters.TestDoubles.PropertyPathExpressionBuilderTestDouble.GiasEstablishment;
 using GiasLocalAuthority =
@@ -98,7 +98,7 @@ public sealed class PropertyPathExpressionBuilderTests
         ParameterExpression root =
             PropertyPathExpressionBuilderTestDouble
                 .CreateEstablishmentParameter();
-        
+
         string nestedPath =
             $"{nameof(GiasEstablishment.LocalAuthority)}.{nameof(GiasLocalAuthority.Name)}";
 
@@ -152,7 +152,7 @@ public sealed class PropertyPathExpressionBuilderTests
         // arrange
         ParameterExpression expression =
             Expression.Parameter(typeof(string), "name");
-        
+
         Type? nullTargetType = null;
 
         // act/assert
