@@ -33,7 +33,8 @@ public sealed class ColumnMappingResolver : IColumnMappingResolver
 
         if (navChain.Count > 1)
         {
-            foreach (var jd in context.Metadata.GetJoinsForNavigationChain(navChain))
+            foreach (JoinDescriptor jd in
+                context.Metadata.GetJoinsForNavigationChain(navChain))
             {
                 context.AddJoin(jd);
             }
