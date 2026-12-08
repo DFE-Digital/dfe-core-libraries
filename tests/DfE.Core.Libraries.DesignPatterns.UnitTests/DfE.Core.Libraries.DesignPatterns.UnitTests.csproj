@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
-    <RootNamespace>DfE.Core.Libraries.DesignPatterns.UnitTests</RootNamespace>
+    <RootNamespace>DfE.Core.Libraries.QueryEngine.UnitTests</RootNamespace>
   </PropertyGroup>
 
   <ItemGroup>
@@ -11,12 +11,15 @@
 
   <ItemGroup>
     <PackageReference Include="coverlet.msbuild" />
-    <PackageReference Include="xunit.v3.mtp-v2" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
     <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" />
+    <PackageReference Include="Moq" />
+    <PackageReference Include="xunit.v3.mtp-v2" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\DfE.Core.Libraries.DesignPatterns\DfE.Core.Libraries.DesignPatterns.csproj" />
+    <ProjectReference Include="..\..\src\DfE.Core.Libraries.QueryEngine\DfE.Core.Libraries.QueryEngine.csproj" />
   </ItemGroup>
 
 </Project>
