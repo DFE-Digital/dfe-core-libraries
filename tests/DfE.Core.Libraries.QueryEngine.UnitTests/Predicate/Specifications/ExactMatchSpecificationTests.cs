@@ -5,6 +5,12 @@ namespace DfE.Core.Libraries.QueryEngine.UnitTests.Predicate.Specifications;
 
 public sealed class ExactMatchSpecificationTests
 {
+    public enum ProviderStatus
+    {
+        Open = 1,
+        Closed = 2
+    }
+
     [Fact]
     public void Constructor_WhenValueIsNull_ThrowsArgumentNullException()
     {
@@ -20,7 +26,7 @@ public sealed class ExactMatchSpecificationTests
     }
 
     [Fact]
-    public void ToExpression_BuildsEqualityExpressionWithConstantValue()
+    public void ToExpression_ForStringProperty_BuildsEqualityExpressionWithConstantValue()
     {
         // arrange
         ExactMatchSpecification<Establishment> specification =
@@ -33,10 +39,67 @@ public sealed class ExactMatchSpecificationTests
         BinaryExpression binary =
             Assert.IsType<BinaryExpression>(expression.Body, exactMatch: false);
         Assert.Equal(ExpressionType.Equal, binary.NodeType);
+
         ConstantExpression right =
             Assert.IsType<ConstantExpression>(binary.Right, exactMatch: false);
         Assert.Equal("100000", right.Value);
         Assert.Equal(typeof(string), right.Type);
+    }
+
+    [Fact]
+    public void ToExpression_ForIntProperty_ConvertsValueAndBuildsTypedConstant()
+    {
+        // arrange
+        ExactMatchSpecification<Establishment> specification =
+            new(nameof(Establishment.NumberOfPupils), "420");
+
+        // act
+        Expression<Func<Establishment, bool>> expression = specification.ToExpression();
+
+        // assert
+        BinaryExpression binary =
+            Assert.IsType<BinaryExpression>(expression.Body, exactMatch: false);
+        Assert.Equal(ExpressionType.Equal, binary.NodeType);
+
+        ConstantExpression right =
+            Assert.IsType<ConstantExpression>(binary.Right, exactMatch: false);
+        Assert.Equal(420, right.Value);
+        Assert.Equal(typeof(int), right.Type);
+    }
+
+    [Fact]
+    public void ToExpression_ForNullableIntPropertyWithWhitespace_BuildsNullConstantOfNullableType()
+    {
+        // arrange
+        ExactMatchSpecification<Establishment> specification =
+            new(nameof(Establishment.AgeLow), "   ");
+
+        // act
+        Expression<Func<Establishment, bool>> expression = specification.ToExpression();
+
+        // assert
+        BinaryExpression binary =
+            Assert.IsType<BinaryExpression>(expression.Body, exactMatch: false);
+        Assert.Equal(ExpressionType.Equal, binary.NodeType);
+
+        ConstantExpression right =
+            Assert.IsType<ConstantExpression>(binary.Right, exactMatch: false);
+        Assert.Null(right.Value);
+        Assert.Equal(typeof(int?), right.Type);
+    }
+
+    [Fact]
+    public void ToExpression_ForNonNullableIntPropertyWithWhitespace_ThrowsFormatException()
+    {
+        // arrange
+        ExactMatchSpecification<Establishment> specification =
+            new(nameof(Establishment.NumberOfPupils), "   ");
+
+        // act/assert
+        FormatException ex =
+            Assert.Throws<FormatException>(() => specification.ToExpression());
+
+        Assert.Contains(nameof(Int32), ex.Message);
     }
 
     [Theory]
@@ -83,9 +146,63 @@ public sealed class ExactMatchSpecificationTests
         Assert.Equal(expected, result);
     }
 
+    [Fact]
+    public void IsSatisfiedBy_WhenCandidateHasEmptyStringProperty_MatchesEmptySearchValue()
+    {
+        // arrange
+        ExactMatchSpecification<Establishment> specification =
+            new(nameof(Establishment.Urn), string.Empty);
+        Establishment candidate = new() { Urn = string.Empty };
+
+        // act
+        bool result = specification.IsSatisfiedBy(candidate);
+
+        // assert
+        Assert.True(result);
+    }
+
+    [Theory]
+    [InlineData("open", ProviderStatus.Open, true)]
+    [InlineData("CLOSED", ProviderStatus.Closed, true)]
+    [InlineData("open", ProviderStatus.Closed, false)]
+    public void IsSatisfiedBy_ForEnumProperty_ParsesCaseInsensitively(
+        string filterValue,
+        ProviderStatus candidateStatus,
+        bool expected)
+    {
+        // arrange
+        ExactMatchSpecification<Establishment> specification =
+            new(nameof(Establishment.Status), filterValue);
+        Establishment candidate = new() { Status = candidateStatus };
+
+        // act
+        bool result = specification.IsSatisfiedBy(candidate);
+
+        // assert
+        Assert.Equal(expected, result);
+    }
+
+    [Fact]
+    public void IsSatisfiedBy_ForNullableIntProperty_MatchesNonNullValue()
+    {
+        // arrange
+        ExactMatchSpecification<Establishment> specification =
+            new(nameof(Establishment.AgeLow), "11");
+        Establishment candidate = new() { AgeLow = 11 };
+
+        // act
+        bool result = specification.IsSatisfiedBy(candidate);
+
+        // assert
+        Assert.True(result);
+    }
+
     public sealed class Establishment
     {
         public string EstablishmentName { get; set; } = string.Empty;
         public string Urn { get; set; } = string.Empty;
+        public int NumberOfPupils { get; set; }
+        public int? AgeLow { get; set; }
+        public ProviderStatus Status { get; set; }
     }
 }
