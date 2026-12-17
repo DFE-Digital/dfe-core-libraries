@@ -26,6 +26,7 @@ public sealed class DefaultContainerFactory : IContainerFactory
         _handlersRegistry = handlerRegistry ?? [];
     }
 
+    [Obsolete]
     public async Task<IContainer> CreateAsync(string key, CancellationToken cancellationToken)
     {
         ContainerOptions options = _optionsMonitor.Get(key) ?? throw new ArgumentException($"ContainerOptions for {key} not registered");
