@@ -13,8 +13,8 @@ public sealed class ConfiguredSpecificationProfileTests
         // assert
         Assert.NotNull(profile.SelectedColumns);
         Assert.Empty(profile.SelectedColumns);
-        Assert.NotNull(profile.Groups);
-        Assert.Empty(profile.Groups);
+        Assert.NotNull(profile.SpecificationGroups);
+        Assert.Empty(profile.SpecificationGroups);
     }
 
     [Fact]
@@ -44,12 +44,12 @@ public sealed class ConfiguredSpecificationProfileTests
         ConfiguredSpecificationProfile profile = new()
         {
             SelectedColumns = selectedColumns,
-            Groups = groups
+            SpecificationGroups = groups
         };
 
         // assert
         Assert.Same(selectedColumns, profile.SelectedColumns);
-        Assert.Same(groups, profile.Groups);
+        Assert.Same(groups, profile.SpecificationGroups);
     }
 
     [Fact]
@@ -65,13 +65,13 @@ public sealed class ConfiguredSpecificationProfileTests
         ConfiguredSpecificationProfile first = new()
         {
             SelectedColumns = selectedColumns,
-            Groups = groups
+            SpecificationGroups = groups
         };
 
         ConfiguredSpecificationProfile second = new()
         {
             SelectedColumns = selectedColumns,
-            Groups = groups
+            SpecificationGroups = groups
         };
 
         // assert
@@ -90,13 +90,13 @@ public sealed class ConfiguredSpecificationProfileTests
         ConfiguredSpecificationProfile first = new()
         {
             SelectedColumns = ["ProviderName"],
-            Groups = [group]
+            SpecificationGroups = [group]
         };
 
         ConfiguredSpecificationProfile second = new()
         {
             SelectedColumns = ["ProviderName"],
-            Groups = [group]
+            SpecificationGroups = [group]
         };
 
         // assert
@@ -118,7 +118,7 @@ public sealed class ConfiguredSpecificationProfileTests
         ConfiguredSpecificationProfile original = new()
         {
             SelectedColumns = initialColumns,
-            Groups = groups
+            SpecificationGroups = groups
         };
 
         // act
@@ -127,6 +127,6 @@ public sealed class ConfiguredSpecificationProfileTests
         // assert
         Assert.Same(initialColumns, original.SelectedColumns);
         Assert.Same(updatedColumns, updated.SelectedColumns);
-        Assert.Same(groups, updated.Groups);
+        Assert.Same(groups, updated.SpecificationGroups);
     }
 }

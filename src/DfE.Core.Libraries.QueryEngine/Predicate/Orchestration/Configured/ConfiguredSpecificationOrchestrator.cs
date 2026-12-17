@@ -35,7 +35,7 @@ public sealed class ConfiguredSpecificationOrchestrator<TEntity>
 
         ConfiguredSpecificationProfile profile = _profileOptions.Get(profileName);
 
-        if (profile is null || profile.Groups is null or { Count: 0 })
+        if (profile is null || profile.SpecificationGroups is null or { Count: 0 })
         {
             throw new InvalidOperationException(
                 $"Export profile '{profileName}' was not found or has no specification groups.");
@@ -48,13 +48,13 @@ public sealed class ConfiguredSpecificationOrchestrator<TEntity>
     {
         ArgumentNullException.ThrowIfNull(profile);
 
-        if (profile.Groups is null or { Count: 0 })
+        if (profile.SpecificationGroups is null or { Count: 0 })
         {
             throw new InvalidOperationException(
                 "No specification groups were found in the export profile configuration.");
         }
 
-        ISpecification<TEntity>? rootSpec = profile.Groups
+        ISpecification<TEntity>? rootSpec = profile.SpecificationGroups
             .Where(group => group is not null && group.Conditions is { Count: > 0 })
             .Select(group => (
                 Spec: BuildGroupSpecification(group!),

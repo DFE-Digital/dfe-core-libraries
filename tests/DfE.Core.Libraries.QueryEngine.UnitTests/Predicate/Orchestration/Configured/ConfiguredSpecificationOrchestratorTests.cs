@@ -96,7 +96,7 @@ public sealed class ConfiguredSpecificationOrchestratorTests
     {
         // arrange
         const string profileName = "empty-groups-profile";
-        ConfiguredSpecificationProfile profile = new() { Groups = [] };
+        ConfiguredSpecificationProfile profile = new() { SpecificationGroups = [] };
         _profileOptions.ReturnsProfile(profileName, profile);
 
         ConfiguredSpecificationOrchestrator<TestEntity> sut = CreateSut();
@@ -120,7 +120,7 @@ public sealed class ConfiguredSpecificationOrchestratorTests
 
         ConfiguredSpecificationProfile profile = new()
         {
-            Groups =
+            SpecificationGroups =
             [
                 new()
                 {
@@ -172,7 +172,7 @@ public sealed class ConfiguredSpecificationOrchestratorTests
     {
         // arrange
         ConfiguredSpecificationOrchestrator<TestEntity> sut = CreateSut();
-        ConfiguredSpecificationProfile profile = new() { Groups = [] };
+        ConfiguredSpecificationProfile profile = new() { SpecificationGroups = [] };
 
         // act & assert
         Assert.Throws<InvalidOperationException>(() => sut.Orchestrate(profile));
@@ -185,7 +185,7 @@ public sealed class ConfiguredSpecificationOrchestratorTests
         ConfiguredSpecificationOrchestrator<TestEntity> sut = CreateSut();
         ConfiguredSpecificationProfile profile = new()
         {
-            Groups =
+            SpecificationGroups =
             [
                 new() { GroupOperator = "AND", Conditions = [] },
                 null!
@@ -214,7 +214,7 @@ public sealed class ConfiguredSpecificationOrchestratorTests
 
         ConfiguredSpecificationProfile profile = new()
         {
-            Groups =
+            SpecificationGroups =
             [
                 new()
                 {
@@ -263,7 +263,7 @@ public sealed class ConfiguredSpecificationOrchestratorTests
 
         ConfiguredSpecificationProfile profile = new()
         {
-            Groups =
+            SpecificationGroups =
             [
                 new()
                 {
@@ -324,7 +324,7 @@ public sealed class ConfiguredSpecificationOrchestratorTests
 
         ConfiguredSpecificationProfile profile = new()
         {
-            Groups =
+            SpecificationGroups =
             [
                 new()
                 {
@@ -374,7 +374,7 @@ public sealed class ConfiguredSpecificationOrchestratorTests
         ConfiguredSpecificationOrchestrator<TestEntity> sut = CreateSut();
         ConfiguredSpecificationProfile profile = new()
         {
-            Groups =
+            SpecificationGroups =
             [
                 new()
                 {
